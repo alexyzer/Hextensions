@@ -31,4 +31,4 @@ side = "BOTH"
 config = "hextensions.mixins.json"
 
 [[accessTransformers]]
-file="accesstransformer.cfg"
+file="META-INF/accesstransformer.cfg"
