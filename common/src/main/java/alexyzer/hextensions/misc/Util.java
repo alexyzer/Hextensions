@@ -1,4 +1,4 @@
-package alexyzer.hextensions.util;
+package alexyzer.hextensions.misc;
 
 import at.petrak.hexcasting.api.casting.castables.ConstMediaAction;
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
@@ -10,7 +10,7 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
 
-public class Misc {
+public class Util {
 
     @SuppressWarnings("UnusedReturnValue") //May still be useful elsewhere, maybe
     public static boolean swapSlots(SlotAccess a, SlotAccess b) {

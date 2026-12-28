@@ -1,8 +1,8 @@
 package alexyzer.hextensions.lib.action.inspection;
 
 import alexyzer.hextensions.Hextensions;
-import alexyzer.hextensions.util.Misc;
 import alexyzer.hextensions.lib.iota.StringIota;
+import alexyzer.hextensions.misc.Util;
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
 import at.petrak.hexcasting.api.casting.iota.Iota;
 import at.petrak.hexcasting.api.casting.iota.ListIota;
@@ -16,7 +16,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.state.properties.Property;
 import org.jetbrains.annotations.NotNull;
 
-public class OpListProperties implements Misc.UnaryOpAction {
+public class OpListProperties implements Util.UnaryOpAction {
 
     public final static OpListProperties INSTANCE = new OpListProperties();
     public final static ResourceLocation RESOURCE_LOCATION = Hextensions.modLoc("inspection/list_properties");

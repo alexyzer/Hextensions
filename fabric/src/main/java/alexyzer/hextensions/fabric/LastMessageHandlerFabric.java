@@ -8,7 +8,7 @@ import net.minecraft.network.chat.ChatType;
 import net.minecraft.network.chat.PlayerChatMessage;
 import net.minecraft.server.level.ServerPlayer;
 
-import static alexyzer.hextensions.util.LastMessageHandler.*;
+import static alexyzer.hextensions.misc.LastMessageHandler.*;
 
 @SuppressWarnings("UnstableApiUsage")
 public class LastMessageHandlerFabric {

@@ -2,7 +2,7 @@ package alexyzer.hextensions.lib.action.inspection;
 
 import alexyzer.hextensions.Hextensions;
 import alexyzer.hextensions.lib.iota.StringIota;
-import alexyzer.hextensions.util.Misc.UnaryOpAction;
+import alexyzer.hextensions.misc.Util.UnaryOpAction;
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
 import at.petrak.hexcasting.api.casting.iota.Iota;
 import at.petrak.hexcasting.api.casting.math.HexDir;

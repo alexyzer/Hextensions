@@ -1,7 +1,7 @@
 package alexyzer.hextensions.lib.action.string;
 
 import alexyzer.hextensions.lib.iota.StringIota;
-import alexyzer.hextensions.util.Misc.UnaryOpAction;
+import alexyzer.hextensions.misc.Util.UnaryOpAction;
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
 import at.petrak.hexcasting.api.casting.iota.EntityIota;
 import at.petrak.hexcasting.api.casting.iota.Iota;

@@ -10,7 +10,7 @@ import net.neoforged.neoforge.registries.NeoForgeRegistries;
 import net.neoforged.neoforge.registries.RegisterEvent;
 
 import static alexyzer.hextensions.Hextensions.MOD_ID;
-import static alexyzer.hextensions.util.LastMessageHandler.*;
+import static alexyzer.hextensions.misc.LastMessageHandler.*;
 
 @EventBusSubscriber(modid = MOD_ID)
 public class LastMessageHandlerNeoForge {

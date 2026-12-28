@@ -1,4 +1,4 @@
-package alexyzer.hextensions.util;
+package alexyzer.hextensions.misc;
 
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;

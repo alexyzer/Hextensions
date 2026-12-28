@@ -2,7 +2,7 @@ package alexyzer.hextensions.lib.action.string;
 
 import alexyzer.hextensions.Hextensions;
 import alexyzer.hextensions.lib.iota.StringIota;
-import alexyzer.hextensions.util.LastMessageHandler;
+import alexyzer.hextensions.misc.LastMessageHandler;
 import at.petrak.hexcasting.api.casting.castables.ConstMediaAction;
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
 import at.petrak.hexcasting.api.casting.iota.GarbageIota;

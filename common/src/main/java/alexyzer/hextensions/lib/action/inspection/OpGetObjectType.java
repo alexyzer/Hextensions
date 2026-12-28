@@ -1,8 +1,8 @@
 package alexyzer.hextensions.lib.action.inspection;
 
 import alexyzer.hextensions.Hextensions;
-import alexyzer.hextensions.util.Misc;
 import alexyzer.hextensions.lib.iota.StringIota;
+import alexyzer.hextensions.misc.Util;
 import at.petrak.hexcasting.api.casting.PatternShapeMatch;
 import at.petrak.hexcasting.api.casting.eval.CastingEnvironment;
 import at.petrak.hexcasting.api.casting.iota.*;
@@ -18,7 +18,7 @@ import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
 
-public class OpGetObjectType implements Misc.UnaryOpAction {
+public class OpGetObjectType implements Util.UnaryOpAction {
 
     public static final OpGetObjectType INSTANCE = new OpGetObjectType();
     public static final ResourceLocation RESOURCE_LOCATION = Hextensions.modLoc("inspection/object_type");

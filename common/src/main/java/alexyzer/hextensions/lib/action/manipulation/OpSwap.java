@@ -1,7 +1,7 @@
 package alexyzer.hextensions.lib.action.manipulation;
 
 import alexyzer.hextensions.Hextensions;
-import alexyzer.hextensions.util.Misc;
+import alexyzer.hextensions.misc.Util;
 import at.petrak.hexcasting.api.casting.OperatorUtils;
 import at.petrak.hexcasting.api.casting.ParticleSpray;
 import at.petrak.hexcasting.api.casting.castables.SpellAction;
@@ -100,7 +100,7 @@ public class OpSwap implements SpellAction {
 
         var particleVec = targetPos.subtract(casterPos).normalize().scale(3);
         return new Result(
-                env_ -> Misc.swapSlots(casterSlot, holderSlot),
+                env_ -> Util.swapSlots(casterSlot, holderSlot),
                 insideOwn ? 0 : MediaConstants.DUST_UNIT / 8,
                 insideOwn ? List.of() : List.of(
                         //A bit of particles flying between caster and target
