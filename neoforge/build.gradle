@@ -38,7 +38,7 @@ dependencies {
     shadowBundle project(path: ':common', configuration: 'transformProductionNeoForge')
 
     //Hex Casting neoforge
-    modImplementation(rootProject.files("libs/hexcasting-neoforge-$rootProject.minecraft_version-${rootProject.hexcasting_version}.jar"))
+    implementation(rootProject.files("libs/hexcasting-neoforge-$rootProject.minecraft_version-${rootProject.hexcasting_version}.jar"))
 
     //HexCasting runtime dependencies
     /* Patchouli  * * * */ modRuntimeOnly("vazkii.patchouli:Patchouli:$rootProject.minecraft_version-$rootProject.patchouli_version-NEOFORGE-SNAPSHOT")
