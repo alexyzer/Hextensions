@@ -6,6 +6,7 @@ import alexyzer.hextensions.lib.action.inspection.OpGetProperty;
 import alexyzer.hextensions.lib.action.inspection.OpListProperties;
 import alexyzer.hextensions.lib.action.manipulation.OpDrop;
 import alexyzer.hextensions.lib.action.manipulation.OpSwap;
+import alexyzer.hextensions.lib.action.misc.OpHash;
 import alexyzer.hextensions.lib.action.string.*;
 import alexyzer.hextensions.lib.arithmetic.StringArithmetic;
 import alexyzer.hextensions.lib.iota.StringIota;
@@ -38,6 +39,7 @@ public final class HextensionsNeoForge {
             helper.register(OpGetProperty.RESOURCE_LOCATION, new ActionRegistryEntry(OpGetProperty.PATTERN, OpGetProperty.INSTANCE));
             helper.register(OpDrop.RESOURCE_LOCATION, new ActionRegistryEntry(OpDrop.PATTERN, OpDrop.INSTANCE));
             helper.register(OpSwap.RESOURCE_LOCATION, new ActionRegistryEntry(OpSwap.PATTERN, OpSwap.INSTANCE));
+            helper.register(OpHash.RESOURCE_LOCATION, new ActionRegistryEntry(OpHash.PATTERN, OpHash.INSTANCE));
         });
 
         event.register(HexRegistries.ARITHMETIC, helper ->

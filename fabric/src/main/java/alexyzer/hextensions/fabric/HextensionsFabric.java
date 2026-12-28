@@ -6,6 +6,7 @@ import alexyzer.hextensions.lib.action.inspection.OpGetProperty;
 import alexyzer.hextensions.lib.action.inspection.OpListProperties;
 import alexyzer.hextensions.lib.action.manipulation.OpDrop;
 import alexyzer.hextensions.lib.action.manipulation.OpSwap;
+import alexyzer.hextensions.lib.action.misc.OpHash;
 import alexyzer.hextensions.lib.action.string.*;
 import alexyzer.hextensions.lib.arithmetic.StringArithmetic;
 import alexyzer.hextensions.lib.iota.StringIota;
@@ -38,6 +39,7 @@ public final class HextensionsFabric implements ModInitializer {
         Registry.register(ACTION_REGISTRY, OpGetProperty.RESOURCE_LOCATION, new ActionRegistryEntry(OpGetProperty.PATTERN, OpGetProperty.INSTANCE));
         Registry.register(ACTION_REGISTRY, OpDrop.RESOURCE_LOCATION, new ActionRegistryEntry(OpDrop.PATTERN, OpDrop.INSTANCE));
         Registry.register(ACTION_REGISTRY, OpSwap.RESOURCE_LOCATION, new ActionRegistryEntry(OpSwap.PATTERN, OpSwap.INSTANCE));
+        Registry.register(ACTION_REGISTRY, OpHash.RESOURCE_LOCATION, new ActionRegistryEntry(OpHash.PATTERN, OpHash.INSTANCE));
 
         Registry.register(ARITHMETIC_REGISTRY, StringArithmetic.RESOURCE_LOCATION, StringArithmetic.INSTANCE);
 

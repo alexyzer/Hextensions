@@ -4,6 +4,7 @@
   "hexcasting.action.hextensions:manipulation/swap": "Swap",
   "hexcasting.mishap.hextensions:bad_swap_target": "something to swap items with",
 
+  "hexcasting.action.hextensions:misc/hash": "Hash Purification",
 
   "hexcasting.iota.hextensions:string": "String",
   "hexcasting.iota.hextensions:string.desc": "a string",
