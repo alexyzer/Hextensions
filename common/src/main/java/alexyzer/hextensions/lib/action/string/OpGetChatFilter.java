@@ -20,7 +20,7 @@ import java.util.List;
 public class OpGetChatFilter implements ConstMediaAction {
 
     public static final OpGetChatFilter INSTANCE = new OpGetChatFilter();
-    public static final HexPattern PATTERN = HexPattern.fromAngleString("aaedqa", HexDir.WEST);
+    public static final HexPattern PATTERN = HexPattern.fromAngleString("aaeda", HexDir.WEST);
     public static final ResourceLocation RESOURCE_LOCATION = Hextensions.modLoc("string/get_chat_filter");
 
     @Override
